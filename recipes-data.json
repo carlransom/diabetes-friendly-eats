@@ -1,0 +1,1783 @@
+[
+ {
+  "id": "steak",
+  "cat": "cat-dinner",
+  "featured": true,
+  "img": "assets/steak.webp",
+  "imgAlt": "Sheet pan with sliced flank steak, roasted peppers, zucchini and red onion",
+  "title": "15-Minute Sheet Pan Steak & Veggies",
+  "desc": "Flank steak and a pile of peppers, zucchini and onion, all roasted on one pan. Dinner's done before the table's set.",
+  "prep": "5 min",
+  "cook": "12 min",
+  "serves": "Serves 4",
+  "carbs": "9g carbs",
+  "ingredients": [
+   "1 lb flank steak, sliced thin against the grain",
+   "2 bell peppers (any color), sliced",
+   "1 medium zucchini, half-moons",
+   "1 red onion, wedges",
+   "2 tbsp olive oil",
+   "2 cloves garlic, minced",
+   "1 tsp smoked paprika",
+   "1 tsp cumin",
+   "Salt and pepper",
+   "Fresh parsley, to finish"
+  ],
+  "steps": [
+   "Heat oven to 450°F and line a sheet pan with foil.",
+   "Toss peppers, zucchini and onion with 1 tbsp oil, half the garlic, salt and pepper; spread on the pan.",
+   "Toss steak with remaining oil, garlic, paprika and cumin.",
+   "Lay steak over the vegetables.",
+   "Roast 10–12 minutes until the steak is browned at the edges and the veg are tender-crisp.",
+   "Rest 3 minutes, scatter parsley, serve."
+  ],
+  "nutrition": {
+   "cal": "380",
+   "carbs": "9g",
+   "fiber": "3g",
+   "protein": "34g",
+   "fat": "22g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "salmon",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Garlic Butter Salmon with Green Beans",
+  "desc": "One skillet, ten minutes of cooking, and a lemon-garlic butter that makes plain salmon feel like a restaurant plate.",
+  "prep": "5 min",
+  "cook": "12 min",
+  "serves": "Serves 4",
+  "carbs": "6g carbs",
+  "ingredients": [
+   "4 salmon fillets (6 oz each)",
+   "12 oz green beans, trimmed",
+   "2 tbsp butter",
+   "3 cloves garlic, sliced",
+   "1 lemon (half juiced, half wedges)",
+   "1 tsp dried dill",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Season salmon with salt, pepper and dill.",
+   "Melt butter in a large skillet over medium-high heat; sear salmon skin-side down 4 minutes.",
+   "Flip, add garlic and green beans around the fish.",
+   "Cover and cook 5–6 minutes until salmon flakes and beans are tender-crisp.",
+   "Squeeze lemon over everything and serve with wedges."
+  ],
+  "nutrition": {
+   "cal": "340",
+   "carbs": "6g",
+   "fiber": "2g",
+   "protein": "32g",
+   "fat": "21g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "eggbites",
+  "cat": "cat-breakfast",
+  "featured": true,
+  "img": "assets/egg-bites.webp",
+  "imgAlt": "Baked spinach and feta egg bites in a muffin tin, golden on top",
+  "title": "Baked Spinach & Feta Egg Bites",
+  "desc": "Grab-and-go egg muffins that keep all week. Spinach, feta, and enough protein to hold you till lunch.",
+  "prep": "10 min",
+  "cook": "18 min",
+  "serves": "Serves 6 (2 bites each)",
+  "carbs": "3g carbs",
+  "ingredients": [
+   "8 large eggs",
+   "1/2 cup cottage cheese",
+   "1 cup fresh spinach, chopped",
+   "1/2 cup crumbled feta",
+   "1/2 cup cherry tomatoes, halved",
+   "1/4 tsp garlic powder",
+   "Salt and pepper",
+   "Nonstick spray"
+  ],
+  "steps": [
+   "Heat oven to 350°F; grease a 12-cup muffin tin.",
+   "Whisk eggs, cottage cheese, garlic powder, salt and pepper.",
+   "Stir in spinach, feta and tomatoes.",
+   "Divide among cups.",
+   "Bake 16–18 minutes until set and lightly golden.",
+   "Cool 5 minutes, then lift out. Keeps in the fridge up to 5 days."
+  ],
+  "nutrition": {
+   "cal": "180",
+   "carbs": "3g",
+   "fiber": "1g",
+   "protein": "14g",
+   "fat": "12g"
+  },
+  "nutNote": "Nutrition per serving, 2 bites (estimate)"
+ },
+ {
+  "id": "parfait",
+  "cat": "cat-breakfast",
+  "featured": false,
+  "title": "Greek Yogurt Berry Parfait",
+  "desc": "Five minutes, one glass, no cooking. Thick yogurt, berries, chia and walnuts — sweet enough to feel like a treat.",
+  "prep": "5 min",
+  "cook": "0 min",
+  "serves": "Serves 1",
+  "carbs": "18g carbs",
+  "ingredients": [
+   "3/4 cup plain nonfat Greek yogurt",
+   "1/2 cup mixed berries",
+   "1 tbsp chia seeds",
+   "2 tbsp chopped walnuts",
+   "1/2 tsp vanilla extract",
+   "A few drops of monk fruit sweetener (optional)"
+  ],
+  "steps": [
+   "Stir vanilla and sweetener into the yogurt.",
+   "Layer half the yogurt in a glass, add half the berries and chia.",
+   "Repeat the layers.",
+   "Top with walnuts and serve."
+  ],
+  "nutrition": {
+   "cal": "260",
+   "carbs": "18g",
+   "fiber": "5g",
+   "protein": "20g",
+   "fat": "10g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "alfredo",
+  "cat": "cat-lowcarb",
+  "featured": false,
+  "title": "Zucchini Noodle Chicken Alfredo",
+  "desc": "Creamy, garlicky, and the 'noodles' are zucchini — so the plate is full and the carbs stay low.",
+  "prep": "10 min",
+  "cook": "15 min",
+  "serves": "Serves 4",
+  "carbs": "8g carbs",
+  "ingredients": [
+   "4 medium zucchini, spiralized",
+   "1 lb chicken breast, sliced",
+   "2 tbsp butter",
+   "3 cloves garlic, minced",
+   "4 oz cream cheese",
+   "1/2 cup grated parmesan",
+   "1/2 cup heavy cream",
+   "Salt, pepper, pinch of nutmeg"
+  ],
+  "steps": [
+   "Sauté chicken in butter until cooked through; set aside.",
+   "In the same pan, soften garlic 30 seconds.",
+   "Add cream cheese and cream; stir until smooth.",
+   "Stir in parmesan, salt, pepper and nutmeg.",
+   "Add zucchini noodles and chicken; toss 2–3 minutes until noodles are just tender.",
+   "Serve right away."
+  ],
+  "nutrition": {
+   "cal": "320",
+   "carbs": "8g",
+   "fiber": "2g",
+   "protein": "34g",
+   "fat": "18g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "medbowls",
+  "cat": "cat-lowcarb",
+  "featured": false,
+  "title": "Mediterranean Cauliflower Rice Bowls",
+  "desc": "Lemon chicken over cauliflower rice with cucumber, tomato, olives and feta. Bright, fresh, and filling.",
+  "prep": "10 min",
+  "cook": "12 min",
+  "serves": "Serves 4",
+  "carbs": "10g carbs",
+  "ingredients": [
+   "1 lb chicken breast, cubed",
+   "4 cups cauliflower rice",
+   "1 cucumber, diced",
+   "1 cup cherry tomatoes, halved",
+   "1/2 cup kalamata olives",
+   "1/2 cup crumbled feta",
+   "2 tbsp olive oil",
+   "1 lemon, juiced",
+   "1 tsp dried oregano",
+   "2 tbsp tahini",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Season chicken with oregano, salt and pepper; cook in 1 tbsp oil until browned.",
+   "Sauté cauliflower rice in remaining oil 4–5 minutes; season with half the lemon juice.",
+   "Whisk tahini with remaining lemon juice and 2 tbsp water.",
+   "Build bowls: cauliflower rice, chicken, cucumber, tomatoes, olives, feta.",
+   "Drizzle with tahini-lemon sauce."
+  ],
+  "nutrition": {
+   "cal": "350",
+   "carbs": "10g",
+   "fiber": "4g",
+   "protein": "32g",
+   "fat": "20g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "stew",
+  "cat": "cat-slowcooker",
+  "featured": false,
+  "title": "Slow Cooker Beef & Mushroom Stew",
+  "desc": "Set it in the morning, come home to a house that smells like Sunday. Beef, mushrooms and vegetables in a rich broth.",
+  "prep": "15 min",
+  "cook": "7 hrs on low (or 4 on high)",
+  "serves": "Serves 6",
+  "carbs": "11g carbs",
+  "ingredients": [
+   "2 lb beef chuck, cubed",
+   "12 oz mushrooms, halved",
+   "3 carrots, sliced",
+   "3 celery stalks, sliced",
+   "1 onion, diced",
+   "3 cloves garlic, minced",
+   "4 cups beef broth",
+   "2 tbsp tomato paste",
+   "1 tsp thyme",
+   "2 bay leaves",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Brown beef in a hot skillet, 3–4 minutes (optional but worth it).",
+   "Add everything to the slow cooker and stir.",
+   "Cook on low 7 hours or high 4 hours.",
+   "Fish out bay leaves, taste for salt, and serve."
+  ],
+  "nutrition": {
+   "cal": "310",
+   "carbs": "11g",
+   "fiber": "3g",
+   "protein": "34g",
+   "fat": "13g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "salsa-chicken",
+  "cat": "cat-slowcooker",
+  "featured": false,
+  "title": "Slow Cooker Salsa Chicken",
+  "desc": "Three ingredients in, shredded chicken out. Spoon it into lettuce cups or over cauliflower rice.",
+  "prep": "5 min",
+  "cook": "4 hrs on low",
+  "serves": "Serves 4",
+  "carbs": "12g carbs",
+  "ingredients": [
+   "1 1/2 lb boneless chicken breasts",
+   "1 1/2 cups salsa (no sugar added)",
+   "1 tsp cumin",
+   "1 tsp chili powder",
+   "1 lime, juiced",
+   "1 bell pepper, diced",
+   "Salt"
+  ],
+  "steps": [
+   "Place chicken in the slow cooker; season with cumin, chili powder and salt.",
+   "Pour salsa over the top.",
+   "Cook on low 4 hours.",
+   "Shred with two forks right in the pot.",
+   "Stir in lime juice and diced pepper; serve."
+  ],
+  "nutrition": {
+   "cal": "290",
+   "carbs": "12g",
+   "fiber": "4g",
+   "protein": "36g",
+   "fat": "8g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "fajita",
+  "cat": "cat-airfryer",
+  "featured": true,
+  "img": "assets/fajita.webp",
+  "imgAlt": "Air fryer chicken fajita bowl with charred peppers, onions, avocado and lime over cauliflower rice",
+  "title": "Air Fryer Chicken Fajita Bowls",
+  "desc": "Charred peppers and onions, juicy chicken, cauliflower rice underneath. The air fryer does the work in 12 minutes.",
+  "prep": "10 min",
+  "cook": "12 min",
+  "serves": "Serves 4",
+  "carbs": "10g carbs",
+  "ingredients": [
+   "1 1/2 lb chicken breast, sliced into strips",
+   "2 bell peppers, sliced",
+   "1 onion, sliced",
+   "2 tbsp olive oil",
+   "1 tbsp fajita seasoning",
+   "4 cups cauliflower rice",
+   "1 avocado, sliced",
+   "1 lime, cut into wedges"
+  ],
+  "steps": [
+   "Heat air fryer to 400°F.",
+   "Toss chicken, peppers and onion with oil and fajita seasoning.",
+   "Cook in a single layer 10–12 minutes, shaking halfway, until chicken is cooked through.",
+   "While it cooks, sauté cauliflower rice 4 minutes with salt.",
+   "Build bowls and top with avocado and lime."
+  ],
+  "nutrition": {
+   "cal": "330",
+   "carbs": "10g",
+   "fiber": "4g",
+   "protein": "36g",
+   "fat": "14g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "nuggets",
+  "cat": "cat-airfryer",
+  "featured": false,
+  "title": "Crispy Air Fryer Chicken Nuggets",
+  "desc": "Almond-flour crust, real chicken, zero drive-through. Kids eat them too — that's the point.",
+  "prep": "10 min",
+  "cook": "12 min",
+  "serves": "Serves 4",
+  "carbs": "4g carbs",
+  "ingredients": [
+   "1 1/2 lb chicken breast, cut into bite-size pieces",
+   "1 cup almond flour",
+   "1/2 cup grated parmesan",
+   "1 tsp paprika",
+   "1 tsp garlic powder",
+   "2 eggs, beaten",
+   "Salt and pepper",
+   "Olive oil spray"
+  ],
+  "steps": [
+   "Heat air fryer to 400°F.",
+   "Mix almond flour, parmesan, paprika, garlic powder, salt and pepper.",
+   "Dip chicken in egg, then coat in the almond mixture.",
+   "Spray the basket, arrange nuggets in one layer, spray tops lightly.",
+   "Cook 10–12 minutes, flipping once, until golden and cooked through."
+  ],
+  "nutrition": {
+   "cal": "280",
+   "carbs": "4g",
+   "fiber": "1g",
+   "protein": "32g",
+   "fat": "13g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "protein-balls",
+  "cat": "cat-snacks",
+  "featured": false,
+  "title": "Chocolate Almond Butter Protein Balls",
+  "desc": "No-bake, five ingredients, and they live in the fridge for the 3 p.m. moment.",
+  "prep": "10 min",
+  "cook": "Chill 30 min",
+  "serves": "Makes 12 balls",
+  "carbs": "4g carbs",
+  "ingredients": [
+   "1 cup almond butter",
+   "1/2 cup almond flour",
+   "1/4 cup unsweetened cocoa powder",
+   "3 tbsp monk fruit sweetener",
+   "2 tbsp chia seeds",
+   "1 tsp vanilla extract",
+   "Pinch of salt"
+  ],
+  "steps": [
+   "Stir everything together until a firm dough forms.",
+   "Roll into 12 balls.",
+   "Chill 30 minutes to set.",
+   "Keep in the fridge up to a week."
+  ],
+  "nutrition": {
+   "cal": "110",
+   "carbs": "4g",
+   "fiber": "2g",
+   "protein": "4g",
+   "fat": "9g"
+  },
+  "nutNote": "Nutrition per ball (estimate)"
+ },
+ {
+  "id": "deviled-eggs",
+  "cat": "cat-snacks",
+  "featured": false,
+  "title": "Everything Bagel Deviled Eggs",
+  "desc": "The classic, with a yogurt swap and the seasoning everyone steals from the bagel shop.",
+  "prep": "10 min",
+  "cook": "12 min",
+  "serves": "Serves 6 (2 halves each)",
+  "carbs": "1g carbs",
+  "ingredients": [
+   "6 large eggs",
+   "3 tbsp plain Greek yogurt",
+   "1 tsp Dijon mustard",
+   "1 tbsp everything bagel seasoning, plus more to top",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Cover eggs with cold water; bring to a boil, then cover and rest 10 minutes.",
+   "Cool in ice water and peel.",
+   "Halve, scoop yolks into a bowl.",
+   "Mash yolks with yogurt, mustard, seasoning, salt and pepper.",
+   "Spoon back into whites and dust with more seasoning."
+  ],
+  "nutrition": {
+   "cal": "90",
+   "carbs": "1g",
+   "fiber": "0g",
+   "protein": "7g",
+   "fat": "6g"
+  },
+  "nutNote": "Nutrition per serving, 2 halves (estimate)"
+ },
+ {
+  "id": "cookies",
+  "cat": "cat-desserts",
+  "featured": true,
+  "img": "assets/cookies.webp",
+  "imgAlt": "Almond flour chocolate chip cookies on a cooling rack",
+  "title": "Almond Flour Chocolate Chip Cookies",
+  "desc": "Soft in the middle, crisp at the edges, sweetened without sugar. The cookie jar is back.",
+  "prep": "10 min",
+  "cook": "12 min",
+  "serves": "Makes 12 cookies",
+  "carbs": "5g carbs",
+  "ingredients": [
+   "2 cups almond flour",
+   "1/2 cup butter, softened",
+   "1/2 cup monk fruit sweetener",
+   "1 egg",
+   "1 tsp vanilla extract",
+   "1/2 tsp baking soda",
+   "1/4 tsp salt",
+   "1/2 cup sugar-free chocolate chips"
+  ],
+  "steps": [
+   "Heat oven to 350°F; line a baking sheet.",
+   "Beat butter and sweetener until fluffy.",
+   "Beat in egg and vanilla.",
+   "Stir in almond flour, baking soda and salt, then fold in chips.",
+   "Scoop 12 balls, flatten slightly.",
+   "Bake 11–12 minutes until edges are golden; cool on the pan."
+  ],
+  "nutrition": {
+   "cal": "160",
+   "carbs": "5g",
+   "fiber": "2g",
+   "protein": "4g",
+   "fat": "14g"
+  },
+  "nutNote": "Nutrition per cookie (estimate)"
+ },
+ {
+  "id": "cheesecake",
+  "cat": "cat-desserts",
+  "featured": false,
+  "title": "No-Bake Lemon Cheesecake Bites",
+  "desc": "Bright, creamy little squares with an almond crust. No oven, no sugar, all dessert.",
+  "prep": "15 min",
+  "cook": "Chill 2 hrs",
+  "serves": "Makes 12 bites",
+  "carbs": "4g carbs",
+  "ingredients": [
+   "1 cup almond flour",
+   "3 tbsp butter, melted",
+   "8 oz cream cheese, softened",
+   "1/2 cup plain Greek yogurt",
+   "1/4 cup monk fruit sweetener",
+   "Zest and juice of 1 lemon",
+   "1 tsp vanilla extract"
+  ],
+  "steps": [
+   "Mix almond flour and melted butter; press into a lined 8-inch square pan.",
+   "Beat cream cheese, yogurt, sweetener, lemon zest and juice, and vanilla until smooth.",
+   "Spread over the crust.",
+   "Chill at least 2 hours.",
+   "Cut into 12 squares and serve cold."
+  ],
+  "nutrition": {
+   "cal": "120",
+   "carbs": "4g",
+   "fiber": "1g",
+   "protein": "3g",
+   "fat": "10g"
+  },
+  "nutNote": "Nutrition per bite (estimate)"
+ },
+ {
+  "id": "jar-salads",
+  "cat": "cat-mealprep",
+  "featured": false,
+  "title": "Mason Jar Greek Salads",
+  "desc": "Dressing on the bottom, greens on top, lunch that stays crisp till Friday.",
+  "prep": "20 min",
+  "cook": "0 min",
+  "serves": "Makes 4 jars",
+  "carbs": "12g carbs",
+  "ingredients": [
+   "1/2 cup chickpeas, rinsed",
+   "1 cucumber, diced",
+   "1 cup cherry tomatoes, halved",
+   "1/2 red onion, sliced",
+   "1/2 cup crumbled feta",
+   "1/2 cup kalamata olives",
+   "4 cups mixed greens",
+   "1/4 cup olive oil",
+   "2 tbsp lemon juice",
+   "1 tsp dried oregano",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Whisk oil, lemon juice, oregano, salt and pepper.",
+   "Divide dressing among 4 wide-mouth jars.",
+   "Layer in order: chickpeas, cucumber, tomatoes, onion, olives, feta, greens on top.",
+   "Seal and refrigerate up to 4 days.",
+   "Shake into a bowl to eat."
+  ],
+  "nutrition": {
+   "cal": "280",
+   "carbs": "12g",
+   "fiber": "4g",
+   "protein": "10g",
+   "fat": "20g"
+  },
+  "nutNote": "Nutrition per jar (estimate)"
+ },
+ {
+  "id": "prep-chicken",
+  "cat": "cat-mealprep",
+  "featured": false,
+  "title": "Sheet Pan Chicken & Veggie Meal Prep",
+  "desc": "One pan, four lunches. Chicken thighs, broccoli, carrots and a small scoop of sweet potato.",
+  "prep": "15 min",
+  "cook": "25 min",
+  "serves": "Serves 4",
+  "carbs": "14g carbs",
+  "ingredients": [
+   "4 boneless chicken thighs",
+   "3 cups broccoli florets",
+   "2 cups baby carrots",
+   "1 medium sweet potato, cubed small",
+   "2 tbsp olive oil",
+   "1 tsp garlic powder",
+   "1 tsp paprika",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Heat oven to 425°F.",
+   "Toss everything with oil and seasonings on a sheet pan.",
+   "Roast 25 minutes until chicken is cooked through and veg are tender.",
+   "Divide into 4 containers.",
+   "Fridge up to 4 days; reheat in the microwave."
+  ],
+  "nutrition": {
+   "cal": "380",
+   "carbs": "14g",
+   "fiber": "4g",
+   "protein": "36g",
+   "fat": "18g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "moroccan-sea-bass",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Moroccan Chermoula-Crusted Sea Bass over Roasted Cauliflower Couscous",
+  "desc": "Bright, herbaceous North African sea bass with toasted cumin and preserved lemon, served over nutty roasted cauliflower.",
+  "prep": "15 min (est.)",
+  "cook": "25 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "7g carbs",
+  "ingredients": [
+   "4 wild-caught sea bass fillets (6 oz each, skin-on)",
+   "1 large head cauliflower",
+   "1 bunch fresh cilantro",
+   "1 bunch flat-leaf parsley",
+   "4 cloves garlic",
+   "1 lemon",
+   "1 jar preserved lemons (rind only)",
+   "Extra-virgin olive oil",
+   "Ground cumin",
+   "Smoked paprika",
+   "Cayenne pepper",
+   "Sea salt",
+   "Black pepper"
+  ],
+  "steps": [
+   "Make the Chermoula: Finely mince cilantro, parsley, garlic, and 1 tablespoon rinsed preserved lemon rind. Whisk into 3 tablespoons olive oil with 1 tsp cumin, 1 tsp smoked paprika, a pinch of cayenne, and sea salt.",
+   "Prep the Base: Pulse cauliflower florets in a food processor until grain-sized. Toss with 1 tablespoon olive oil and salt, spread on a sheet pan, and roast at 425°F (220°C) for 15 minutes until lightly browned and dry—never steamed or mushy.",
+   "Sear the Fish: Score the sea bass skin. Pan-sear skin-side down in a hot skillet for 4 minutes until crisp, flip, spoon chermoula over the flesh, and finish in the oven for 5 minutes. Serve over the roasted cauliflower."
+  ],
+  "nutrition": {
+   "cal": "410",
+   "carbs": "7g",
+   "fiber": "5g",
+   "protein": "36g",
+   "fat": "24g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "lomo-saltado",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Peruvian Lomo Saltado with Jicama \"Frites\"",
+  "desc": "Seared beef strips, blistered red onion and tomato, tossed with crisp golden jicama fries — a Peruvian classic, reimagined.",
+  "prep": "15 min (est.)",
+  "cook": "25 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "9g carbs",
+  "ingredients": [
+   "1.5 lbs beef tenderloin or top sirloin, sliced into thick strips",
+   "1 medium jicama (peeled and cut into fry-sized batons)",
+   "1 red onion (thickly wedged)",
+   "2 Roma tomatoes (wedged)",
+   "1 bunch cilantro",
+   "2 cloves garlic",
+   "1-inch piece fresh ginger",
+   "Avocado oil",
+   "Coconut aminos (or low-sodium tamari)",
+   "Red wine vinegar",
+   "Ají amarillo paste (unsweetened)",
+   "Black pepper"
+  ],
+  "steps": [
+   "Crisp the Jicama: Toss jicama batons in 1 tablespoon avocado oil and salt. Air-fry or roast at 425°F for 22–25 minutes until golden on the edges.",
+   "High-Heat Sear: Heat 1 tablespoon avocado oil in a carbon-steel wok or cast-iron skillet until smoking. Sear beef strips in batches for 90 seconds per side so they brown without steaming; set aside.",
+   "Deglaze & Toss: In the same pan, blister the red onion, garlic, and ginger for 1 minute. Add tomatoes, 3 tablespoons coconut aminos, 2 tablespoons red wine vinegar, and 1 teaspoon ají amarillo paste. Return beef and jicama to the pan, toss for 30 seconds to coat, and finish with fresh cilantro."
+  ],
+  "nutrition": {
+   "cal": "445",
+   "carbs": "9g",
+   "fiber": "7g",
+   "protein": "38g",
+   "fat": "22g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "bulgogi-wraps",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Korean Spicy Pork Bulgogi (Jeyuk Bokkeum) Lettuce Wraps",
+  "desc": "Spicy-sweet Korean pork, caramelized at the edges and wrapped in cool, crisp lettuce leaves.",
+  "prep": "15 min (est., plus 30 min marinating)",
+  "cook": "10 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "5g carbs",
+  "ingredients": [
+   "1.5 lbs thinly sliced pork shoulder or pork loin",
+   "2 heads butter lettuce or perilla leaves",
+   "4 scallions",
+   "1 small Korean radish (or daikon)",
+   "4 cloves garlic",
+   "1-inch ginger root",
+   "1 jalapeño",
+   "Sugar-free gochujang (or gochugaru chili flakes mixed with miso paste)",
+   "Toasted sesame oil",
+   "Tamari",
+   "Granular monk fruit sweetener",
+   "Toasted sesame seeds"
+  ],
+  "steps": [
+   "Marinade: Grate 2 tablespoons of radish, garlic, and ginger. Mix with 2 tablespoons gochugaru (Korean chili flakes), 1 tablespoon red miso, 2 tablespoons tamari, 1 tablespoon sesame oil, and 1 teaspoon monk fruit. Toss with sliced pork and marinate for 30 minutes.",
+   "Stir-Fry: Cook pork over high heat in a wide skillet for 5–6 minutes until caramelized at the edges. Toss in sliced scallions and jalapeño during the final minute.",
+   "Serve: Garnish with sesame seeds and serve family-style wrapped in chilled butter lettuce leaves."
+  ],
+  "nutrition": {
+   "cal": "390",
+   "carbs": "5g",
+   "fiber": "3g",
+   "protein": "34g",
+   "fat": "25g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "tom-kha-gai",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Thai Tom Kha Gai (Coconut Galangal Chicken Soup)",
+  "desc": "Fragrant coconut soup with chicken, mushrooms, lemongrass and lime — rich, tangy and warming.",
+  "prep": "15 min (est.)",
+  "cook": "20 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "6g carbs",
+  "ingredients": [
+   "1.5 lbs boneless, skinless chicken thighs, sliced thin",
+   "8 oz cremini or oyster mushrooms (sliced)",
+   "2 stalks lemongrass (bruised and cut into 2-inch pieces)",
+   "1-inch fresh galangal (or ginger, sliced)",
+   "4 makrut lime leaves",
+   "2 Thai bird chilies",
+   "2 limes",
+   "Fresh cilantro",
+   "1 can (13.5 oz) full-fat unsweetened coconut milk",
+   "3 cups chicken bone broth",
+   "Fish sauce"
+  ],
+  "steps": [
+   "Infuse the Broth: Bring bone broth, lemongrass, galangal, makrut lime leaves, and smashed chilies to a gentle simmer for 10 minutes to extract essential oils.",
+   "Poach & Enrich: Add chicken thighs and mushrooms; simmer gently for 8 minutes until chicken is cooked through. Pour in coconut milk and warm through without boiling (boiling splits the coconut emulsion).",
+   "Balance: Remove from heat and season with 2 tablespoons fish sauce and the juice of 2 limes. Garnish with cilantro leaves."
+  ],
+  "nutrition": {
+   "cal": "430",
+   "carbs": "6g",
+   "fiber": "2g",
+   "protein": "35g",
+   "fat": "29g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "ratatouille-duck",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "French Provençal Ratatouille with Herb-Seared Duck Breast",
+  "desc": "Crisp-skinned duck breast over slow-cooked Provençal ratatouille, finished with fresh basil.",
+  "prep": "15 min (est.)",
+  "cook": "40 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "8g carbs",
+  "ingredients": [
+   "2 large boneless duck breasts (about 12 oz each)",
+   "1 medium eggplant",
+   "2 zucchini",
+   "1 red bell pepper",
+   "1 yellow onion",
+   "3 Roma tomatoes",
+   "4 cloves garlic",
+   "Fresh thyme",
+   "Fresh basil",
+   "Extra-virgin olive oil",
+   "Herbes de Provence",
+   "Sea salt",
+   "Cracked black pepper"
+  ],
+  "steps": [
+   "Render the Duck: Score duck skin in a crosshatch pattern without cutting into the meat. Place skin-side down in a cold skillet, turn heat to medium-low, and render fat for 15 minutes until skin is mahogany and crisp. Flip for 3 minutes for medium-rare; rest 10 minutes before slicing.",
+   "Simmer Ratatouille: Dice eggplant, zucchini, bell pepper, onion, and tomatoes into uniform ½-inch cubes. Sauté onion and garlic in 1 tablespoon rendered duck fat, add remaining vegetables and 1 teaspoon herbes de Provence, and simmer covered for 20 minutes until tender. Finish with torn basil."
+  ],
+  "nutrition": {
+   "cal": "480",
+   "carbs": "8g",
+   "fiber": "4g",
+   "protein": "32g",
+   "fat": "35g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "palak-paneer",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Indian Palak Paneer with Crispy Spiced Halloumi",
+  "desc": "Creamy spiced spinach with golden, crisp-edged halloumi — a rich vegetarian main.",
+  "prep": "15 min (est.)",
+  "cook": "20 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "6g carbs",
+  "ingredients": [
+   "12 oz halloumi or paneer cheese (cubed)",
+   "½ cup full-fat Greek yogurt (or heavy cream)",
+   "1 lb fresh baby spinach",
+   "1 medium yellow onion",
+   "1 Roma tomato",
+   "3 cloves garlic",
+   "1-inch ginger",
+   "1 serrano chili",
+   "Fresh cilantro",
+   "Ghee (clarified butter)",
+   "Cumin seeds",
+   "Garam masala",
+   "Ground turmeric",
+   "Ground coriander",
+   "Salt"
+  ],
+  "steps": [
+   "Blanch & Purée: Blanch spinach in boiling salted water for 60 seconds, then shock in ice water to lock in chlorophyll. Blend with cilantro and serrano chili into a velvety purée.",
+   "Build the Masala: Bloom 1 teaspoon cumin seeds in 1 tablespoon ghee. Add diced onion, garlic, and ginger; cook until golden. Stir in diced tomato, 1 tsp coriander, ½ tsp turmeric, and 1 tsp garam masala until oil separates.",
+   "Finish: Fold in the spinach purée and Greek yogurt. In a separate dry nonstick pan, sear halloumi cubes until golden crusted, then fold into the greens just before serving."
+  ],
+  "nutrition": {
+   "cal": "420",
+   "carbs": "6g",
+   "fiber": "4g",
+   "protein": "28g",
+   "fat": "31g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "lamb-keftedes",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Greek Lamb Keftedes with Tzatziki & Marinated Artichoke Salad",
+  "desc": "Herb-flecked lamb meatballs with cool tzatziki and a bright marinated artichoke salad.",
+  "prep": "20 min (est.)",
+  "cook": "20 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "7g carbs",
+  "ingredients": [
+   "1.5 lbs ground lamb",
+   "1 cup full-fat strained Greek yogurt (2% or 5%)",
+   "1 English cucumber",
+   "1 red onion",
+   "1 bunch fresh mint",
+   "1 bunch fresh dill",
+   "3 cloves garlic",
+   "2 lemons",
+   "1 jar marinated artichoke hearts (in olive oil/water, no sugar)",
+   "Kalamata olives",
+   "Dried oregano",
+   "Ground cinnamon",
+   "Olive oil"
+  ],
+  "steps": [
+   "Form & Bake Keftedes: Grate half the red onion and squeeze out excess liquid. Mix with ground lamb, 2 minced garlic cloves, chopped mint, 1 tsp dried oregano, ¼ tsp cinnamon, salt, and pepper. Roll into 16 meatballs and roast at 400°F (200°C) for 16–18 minutes.",
+   "Prepare Tzatziki: Grate half the cucumber, salt it, and squeeze dry in a clean towel. Mix with Greek yogurt, 1 grated garlic clove, chopped dill, 1 tablespoon olive oil, and juice of 1 lemon.",
+   "Assemble: Toss drained artichoke hearts, halved Kalamata olives, diced remaining cucumber, and lemon juice as a bright side salad alongside the meatballs and tzatziki."
+  ],
+  "nutrition": {
+   "cal": "460",
+   "carbs": "7g",
+   "fiber": "4g",
+   "protein": "35g",
+   "fat": "32g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "moqueca",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Brazilian Moqueca Baiana (Coconut-Lime Snapper Stew)",
+  "desc": "Bahian coconut-lime stew with tender snapper, sweet peppers and cilantro.",
+  "prep": "15 min (est., plus 15 min marinating)",
+  "cook": "15 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "7g carbs",
+  "ingredients": [
+   "1.5 lbs firm white fish (red snapper, halibut, or cod), cut into 2-inch chunks",
+   "1 red bell pepper",
+   "1 yellow bell pepper",
+   "1 medium yellow onion",
+   "2 ripe tomatoes",
+   "3 cloves garlic",
+   "1 bunch cilantro",
+   "2 limes",
+   "1 can (13.5 oz) unsweetened coconut milk",
+   "1 tablespoon red palm oil (or olive oil + ½ tsp annatto/paprika)",
+   "Sea salt"
+  ],
+  "steps": [
+   "Marinate Fish: Toss fish chunks with lime juice, minced garlic, and sea salt; let sit for 15 minutes while prepping vegetables.",
+   "Layer the Stew: Thinly slice onion, bell peppers, and tomatoes into rings. Heat red palm oil in a heavy Dutch oven, layer half the vegetables, top with fish, and cover with remaining vegetables.",
+   "Simmer: Pour coconut milk over the top, cover tightly, and simmer gently over medium-low heat for 12–15 minutes until fish flakes easily. Scatter generously with chopped cilantro before serving."
+  ],
+  "nutrition": {
+   "cal": "405",
+   "carbs": "7g",
+   "fiber": "3g",
+   "protein": "36g",
+   "fat": "25g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "gambas-al-ajillo",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Spanish Garlic Shrimp (Gambas al Ajillo) with Shaved Fennel & Asparagus",
+  "desc": "Sizzling garlic shrimp in smoked-paprika olive oil, with crisp asparagus and shaved fennel.",
+  "prep": "10 min (est.)",
+  "cook": "10 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "6g carbs",
+  "ingredients": [
+   "1.5 lbs large wild shrimp (peeled and deveined, tails on)",
+   "1 bunch thin asparagus (woody ends snapped)",
+   "1 bulb fresh fennel (cored and shaved paper-thin)",
+   "6 cloves garlic (thinly sliced)",
+   "1 lemon",
+   "Flat-leaf parsley",
+   "Extra-virgin olive oil",
+   "Dry sherry (optional, 2 tbsp)",
+   "Smoked Spanish paprika (pimentón)",
+   "Crushed red pepper flakes"
+  ],
+  "steps": [
+   "Toss the Salad: Toss shaved fennel with lemon juice, 1 tablespoon olive oil, and sea salt so it softens slightly while cooking the shrimp.",
+   "Blister Asparagus: Sear asparagus in a hot skillet with 1 teaspoon olive oil for 3–4 minutes until bright green and crisp-tender; plate alongside fennel.",
+   "Sizzle the Shrimp: In the same skillet, warm ¼ cup olive oil over medium heat. Add sliced garlic and red pepper flakes; cook 60 seconds until garlic is fragrant (not brown). Add shrimp and 1 tsp smoked paprika, cooking 2 minutes per side until opaque. Deglaze with sherry, toss with parsley, and spoon garlic oil over the shrimp and asparagus."
+  ],
+  "nutrition": {
+   "cal": "360",
+   "carbs": "6g",
+   "fiber": "4g",
+   "protein": "34g",
+   "fat": "22g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "adana-kebabs",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Turkish Grilled Chicken Adana Kebabs with Sumac Onion Salad",
+  "desc": "Char-grilled spiced chicken kebabs with tangy sumac-rubbed red onions.",
+  "prep": "20 min (est.)",
+  "cook": "10 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "5g carbs",
+  "ingredients": [
+   "1.5 lbs ground chicken (preferably dark meat or a mix of breast and thigh for moisture)",
+   "1 red bell pepper (finely minced and squeezed dry)",
+   "1 large red onion (halved and thinly sliced)",
+   "1 bunch flat-leaf parsley",
+   "3 cloves garlic",
+   "1 lemon",
+   "Ground sumac",
+   "Aleppo pepper (or mild chili flakes)",
+   "Ground cumin",
+   "Olive oil",
+   "Wooden or metal skewers"
+  ],
+  "steps": [
+   "Season & Skewer: Combine ground chicken, squeezed red bell pepper, minced garlic, finely chopped parsley, 1 tsp cumin, 1 tsp Aleppo pepper, and salt. Knead for 2 minutes until tacky, then mold onto flat skewers in elongated ribbons.",
+   "Make Sumac Onions: Rub sliced red onions with 1 tablespoon ground sumac, a pinch of salt, lemon juice, and remaining parsley leaves until softened and vibrant magenta.",
+   "Grill: Grill or broil skewers over high heat for 4–5 minutes per side until charred outside and cooked through (165°F internal temperature). Serve immediately over the sumac onion salad."
+  ],
+  "nutrition": {
+   "cal": "380",
+   "carbs": "5g",
+   "fiber": "2g",
+   "protein": "39g",
+   "fat": "21g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "shakshuka",
+  "cat": "cat-breakfast",
+  "featured": false,
+  "title": "Levantine Shakshuka with Whipped Labneh & Za'atar",
+  "desc": "Eggs poached in a spiced, slow-simmered tomato and red pepper sauce, finished with whipped labneh and za'atar.",
+  "prep": "10 min (est.)",
+  "cook": "20 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "7g carbs",
+  "ingredients": [
+   "8 large pasture-raised eggs",
+   "½ cup full-fat labneh (or strained Greek yogurt)",
+   "1 red bell pepper (diced)",
+   "1 medium yellow onion (diced)",
+   "4 cloves garlic (minced)",
+   "1 jalapeño (seeded and minced)",
+   "1 bunch fresh cilantro",
+   "1 bunch flat-leaf parsley",
+   "1 can (28 oz) crushed San Marzano tomatoes (no sugar added)",
+   "Extra-virgin olive oil",
+   "Ground cumin",
+   "Smoked paprika",
+   "Cayenne pepper",
+   "Za'atar spice blend",
+   "Sea salt"
+  ],
+  "steps": [
+   "Build the Base: Heat 2 tablespoons olive oil in a wide, deep skillet over medium heat. Sauté onion and bell pepper for 6 minutes until softened. Add garlic, jalapeño, 1 ½ teaspoons cumin, 1 teaspoon smoked paprika, and a pinch of cayenne; toast for 60 seconds.",
+   "Simmer & Poach: Pour in crushed tomatoes and salt; simmer for 10 minutes until thickened. Make 8 shallow wells with the back of a spoon, crack one egg into each well, cover, and cook 5–7 minutes until whites are set and yolks remain runny.",
+   "Garnish: Dollop cold labneh over the warm sauce, scatter with za'atar, cilantro, and parsley, and serve immediately."
+  ],
+  "nutrition": {
+   "cal": "315",
+   "carbs": "7g",
+   "fiber": "3g",
+   "protein": "21g",
+   "fat": "22g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "tamagoyaki-salmon",
+  "cat": "cat-breakfast",
+  "featured": false,
+  "title": "Japanese Tamagoyaki (Rolled Dashi Omelet) with Miso-Glazed Salmon",
+  "desc": "Delicate rolled dashi omelet with miso-glazed salmon and grated daikon.",
+  "prep": "10 min (est.)",
+  "cook": "15 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "3g carbs",
+  "ingredients": [
+   "8 large eggs",
+   "4 wild salmon fillets (4 oz each, skin-on)",
+   "3 scallions (thinly sliced)",
+   "2-inch piece daikon radish (grated)",
+   "1-inch fresh ginger (grated)",
+   "1 cup dashi stock (or water + ½ tsp hondashi granules)",
+   "White miso paste",
+   "Tamari",
+   "Toasted sesame oil",
+   "Liquid monk fruit extract (zero-carb)",
+   "Avocado oil"
+  ],
+  "steps": [
+   "Bake the Salmon: Whisk 1 tablespoon white miso, 1 teaspoon tamari, 1 teaspoon sesame oil, grated ginger, and 3 drops liquid monk fruit. Brush over salmon fillets and broil on high for 6–7 minutes until caramelized.",
+   "Whisk the Tamagoyaki: Gently beat eggs with ½ cup dashi stock, 1 teaspoon tamari, and 4 drops liquid monk fruit (avoid over-whisking to prevent air bubbles).",
+   "Roll the Omelet: Lightly oil a rectangular tamagoyaki pan or 8-inch nonstick skillet over medium heat. Pour in a thin layer of egg; as it sets, roll it to one side of the pan. Oil the empty space, pour in more egg (lifting the roll so raw egg flows underneath), and roll again. Repeat 3–4 times, slice into medallions, and serve alongside salmon and grated daikon."
+  ],
+  "nutrition": {
+   "cal": "395",
+   "carbs": "3g",
+   "fiber": "1g",
+   "protein": "34g",
+   "fat": "27g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "huevos-divorciados",
+  "cat": "cat-breakfast",
+  "featured": false,
+  "title": "Mexican Huevos Divorciados over Crispy Chicharrón & Avocado",
+  "desc": "Crispy pork rinds topped with fried eggs, red and green salsas, avocado and queso fresco.",
+  "prep": "15 min (est.)",
+  "cook": "15 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "6g carbs",
+  "ingredients": [
+   "8 large eggs",
+   "3 oz plain pork rinds (chicharrónes)",
+   "½ cup crumbled queso fresco",
+   "6 tomatillos (husked and rinsed)",
+   "3 Roma tomatoes",
+   "2 ripe avocados (sliced)",
+   "1 white onion",
+   "2 jalapeños",
+   "3 cloves garlic",
+   "1 bunch cilantro",
+   "2 limes",
+   "Avocado oil",
+   "Dried ancho chili (or 1 tsp ancho chili powder)",
+   "Sea salt"
+  ],
+  "steps": [
+   "Roast the Dual Salsas: Broil tomatillos, Roma tomatoes, jalapeños, half the onion, and unpeeled garlic on a sheet pan for 8 minutes until blistered. Blend tomatillos with 1 jalapeño, half the cilantro, lime juice, and salt for salsa verde. Blend tomatoes with the remaining jalapeño, ancho chili, garlic, and salt for salsa roja.",
+   "Fry the Eggs: Fry 8 eggs sunny-side up in avocado oil until edges are lacy and crisp.",
+   "Plate: Divide pork rinds across 4 plates, top each with two eggs, ladle salsa verde over one egg and salsa roja over the other, and garnish with sliced avocado, queso fresco, and minced onion."
+  ],
+  "nutrition": {
+   "cal": "440",
+   "carbs": "6g",
+   "fiber": "5g",
+   "protein": "28g",
+   "fat": "33g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "panna-cotta",
+  "cat": "cat-desserts",
+  "featured": false,
+  "title": "Italian Espresso & Mascarpone Panna Cotta",
+  "desc": "Silky espresso-mascarpone custard, set with gelatin and dusted with cocoa.",
+  "prep": "15 min (est.)",
+  "cook": "10 min (est.) · chill 3 hrs",
+  "serves": "Serves 4",
+  "carbs": "3g carbs",
+  "ingredients": [
+   "1 cup heavy whipping cream",
+   "8 oz full-fat mascarpone cheese (room temperature)",
+   "½ cup freshly brewed espresso (cooled slightly)",
+   "1 packet (2 ¼ tsp) unflavored grass-fed gelatin powder",
+   "3 tablespoons powdered allulose or erythritol-monk fruit blend",
+   "1 teaspoon pure vanilla extract",
+   "1 tablespoon unsweetened Dutch-process cocoa powder",
+   "Pinch of sea salt"
+  ],
+  "steps": [
+   "Bloom the Gelatin: Pour warm espresso into a small bowl, sprinkle gelatin evenly over the surface, and let stand for 5 minutes until spongy.",
+   "Infuse the Cream: In a saucepan over low heat, warm heavy cream, powdered sweetener, vanilla, and sea salt until steam rises (do not boil). Remove from heat and whisk in the bloomed gelatin until completely dissolved.",
+   "Emulsify & Chill: Whisk the warm cream mixture gradually into the room-temperature mascarpone until velvety smooth. Divide into 4 ramekins, chill for at least 3 hours until set, and dust lightly with unsweetened cocoa powder before serving."
+  ],
+  "nutrition": {
+   "cal": "340",
+   "carbs": "3g",
+   "fiber": "1g",
+   "protein": "6g",
+   "fat": "34g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "pistachio-mousse",
+  "cat": "cat-desserts",
+  "featured": false,
+  "title": "Middle Eastern Cardamom & Rosewater Pistachio Cheesecake Mousse",
+  "desc": "A no-bake whipped cream cheese and labneh mousse scented with cardamom and rosewater, topped with toasted pistachios.",
+  "prep": "15 min (est.)",
+  "cook": "5 min (est.) · chill 30 min",
+  "serves": "Serves 4",
+  "carbs": "5g carbs",
+  "ingredients": [
+   "8 oz full-fat cream cheese (softened)",
+   "½ cup heavy whipping cream",
+   "¼ cup full-fat Greek yogurt or labneh",
+   "⅓ cup shelled raw pistachios (finely chopped)",
+   "3 tablespoons powdered monk fruit/allulose sweetener",
+   "½ teaspoon freshly ground green cardamom",
+   "½ teaspoon culinary rosewater (or orange blossom water)",
+   "½ teaspoon vanilla extract"
+  ],
+  "steps": [
+   "Whip the Base: Beat softened cream cheese, Greek yogurt, powdered sweetener, ground cardamom, rosewater, and vanilla with a hand mixer for 2 minutes until completely smooth and aerated.",
+   "Fold in Cream: In a separate chilled bowl, whip heavy cream to stiff peaks. Gently fold the whipped cream into the spiced cream cheese mixture in two additions to preserve volume.",
+   "Toast & Serve: Toast chopped pistachios in a dry skillet over medium heat for 2 minutes until fragrant. Spoon mousse into 4 coupe glasses, chill 30 minutes, and top with warm toasted pistachios."
+  ],
+  "nutrition": {
+   "cal": "365",
+   "carbs": "5g",
+   "fiber": "2g",
+   "protein": "9g",
+   "fat": "33g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "jalapeno-popper-burger-skillet",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "All-American Jalapeño Popper Bacon Cheeseburger Skillet",
+  "desc": "A creamy one-skillet cheeseburger with crispy bacon, jalapeño heat, melted sharp cheddar and tangy pickles, served over crisp lettuce.",
+  "prep": "10 min (est.)",
+  "cook": "20 min (est.)",
+  "serves": "Serves 4",
+  "carbs": "4g carbs",
+  "ingredients": [
+   "1.5 lbs Laura's Lean 92% Lean Ground Beef (or Certified Angus Beef ground chuck)",
+   "6 slices Oscar Mayer Center Cut Bacon (chopped)",
+   "4 oz Philadelphia Original Cream Cheese (cubed, room temperature)",
+   "1 cup Tillamook Sharp Cheddar Cheese (shredded)",
+   "2 tbsp Land O'Lakes Unsalted Butter",
+   "2 fresh jalapeño peppers (seeded, finely diced)",
+   "1 head Dole Iceberg or Romaine Lettuce",
+   "4 Mount Olive Kosher Dill Pickle Spears (diced)",
+   "3 tbsp Heinz Tomato Ketchup with No Sugar Added",
+   "1 tbsp French's Classic Yellow Mustard",
+   "1 tbsp Hellmann's Real Mayonnaise",
+   "1 tsp McCormick Garlic Powder",
+   "1 tsp McCormick Onion Powder",
+   "Morton Kosher Salt & McCormick Coarse Ground Black Pepper"
+  ],
+  "steps": [
+   "Crisp the Bacon: Cook chopped Oscar Mayer bacon in a large cast-iron skillet over medium heat for 6–7 minutes until crisp. Transfer bacon to a paper towel-lined plate, leaving 1 tablespoon of drippings in the pan.",
+   "Brown the Beef & Peppers: Increase heat to medium-high. Add ground beef, diced jalapeños, McCormick garlic powder, onion powder, salt, and black pepper. Sear undisturbed for 3 minutes to develop a deep crust, then break apart and cook until browned; drain excess fat.",
+   "Build the Burger Sauce & Melt: Reduce heat to low. Stir in Land O'Lakes butter, cubed Philadelphia cream cheese, Heinz No Sugar Added Ketchup, French's yellow mustard, and Hellmann's mayonnaise until smooth and creamy. Fold in half the cooked bacon and top with Tillamook cheddar; cover for 2 minutes until melted.",
+   "Serve: Garnish with the remaining crispy bacon and diced Mount Olive dill pickles, serving over shredded Dole lettuce or scooped into crisp lettuce cups."
+  ],
+  "nutrition": {
+   "cal": "520",
+   "carbs": "4g",
+   "fiber": "1g",
+   "protein": "37g",
+   "fat": "39g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "lemon-cod-asparagus",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Lemon Herb Butter Cod with Roasted Asparagus",
+  "desc": "Flaky cod fillets in a lemon-butter pan sauce, with asparagus roasted right alongside. A quiet, bright dinner that comes together in one pan.",
+  "prep": "10 min",
+  "cook": "15 min",
+  "serves": "Serves 4",
+  "carbs": "4g carbs",
+  "ingredients": [
+   "4 cod fillets (6 oz each)",
+   "1 lb asparagus (woody ends snapped)",
+   "1 lemon (half juiced, half sliced)",
+   "3 cloves garlic (minced)",
+   "2 tbsp chopped parsley",
+   "3 tbsp butter",
+   "2 tbsp olive oil",
+   "1 tsp dried thyme",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Roast the Asparagus: Heat oven to 425°F. Toss asparagus with 1 tbsp olive oil, salt and pepper; spread on a sheet pan and roast 10 minutes.",
+   "Sear the Cod: Season cod with salt, pepper and thyme. Heat remaining oil in a skillet over medium-high heat; sear cod 3–4 minutes per side until it flakes.",
+   "Make the Pan Sauce: Lower heat; melt butter with garlic and lemon juice, spooning it over the fish for 1 minute.",
+   "Serve: Plate cod with asparagus, lemon slices and parsley."
+  ],
+  "nutrition": {
+   "cal": "340",
+   "carbs": "4g",
+   "fiber": "2g",
+   "protein": "36g",
+   "fat": "18g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "tuscan-garlic-chicken",
+  "cat": "cat-dinner",
+  "featured": false,
+  "title": "Creamy Tuscan Garlic Chicken with Sun-Dried Tomatoes & Spinach",
+  "desc": "Chicken thighs simmered in a garlicky cream sauce with sun-dried tomatoes and wilted spinach. Rich, but the plate stays low-carb.",
+  "prep": "10 min",
+  "cook": "20 min",
+  "serves": "Serves 4",
+  "carbs": "6g carbs",
+  "ingredients": [
+   "4 boneless chicken thighs",
+   "3 cups baby spinach",
+   "1/2 cup sun-dried tomatoes in oil (drained, sliced)",
+   "4 cloves garlic (minced)",
+   "1 small onion (diced)",
+   "3/4 cup heavy cream",
+   "1/2 cup grated parmesan",
+   "2 tbsp olive oil",
+   "1 tsp Italian seasoning",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Brown the Chicken: Season thighs with salt, pepper and Italian seasoning; sear in olive oil 5 minutes per side until golden. Remove to a plate.",
+   "Build the Sauce: Soften onion and garlic in the same pan 2 minutes. Add sun-dried tomatoes, cream and parmesan; stir until the sauce thickens slightly.",
+   "Finish: Return chicken to the pan, nestle into the sauce, and simmer 8–10 minutes until cooked through.",
+   "Wilt the Spinach: Stir in spinach and cook 1 minute until just wilted. Serve."
+  ],
+  "nutrition": {
+   "cal": "420",
+   "carbs": "6g",
+   "fiber": "2g",
+   "protein": "38g",
+   "fat": "26g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "sausage-cheddar-casserole",
+  "cat": "cat-breakfast",
+  "featured": false,
+  "title": "Sausage & Cheddar Breakfast Casserole",
+  "desc": "Eggs, sausage, cheddar and peppers baked into one sliceable casserole. Make it Sunday, reheat it all week.",
+  "prep": "15 min",
+  "cook": "30 min",
+  "serves": "Serves 6",
+  "carbs": "4g carbs",
+  "ingredients": [
+   "12 large eggs",
+   "1 lb pork sausage (crumbled)",
+   "1 bell pepper (diced)",
+   "1/2 onion (diced)",
+   "2 cups baby spinach",
+   "1 1/2 cups shredded cheddar",
+   "1/2 cup heavy cream",
+   "1 tbsp olive oil",
+   "1 tsp garlic powder",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Cook the Sausage: Brown sausage in a skillet, breaking it up; drain and set aside.",
+   "Whisk the Base: Whisk eggs with cream, garlic powder, salt and pepper.",
+   "Assemble: Grease a 9x13 baking dish. Layer sausage, peppers, onion, spinach and cheddar; pour eggs over the top.",
+   "Bake: Bake at 350°F for 28–30 minutes until set in the center. Rest 5 minutes, slice, and serve. Keeps in the fridge up to 4 days."
+  ],
+  "nutrition": {
+   "cal": "380",
+   "carbs": "4g",
+   "fiber": "1g",
+   "protein": "24g",
+   "fat": "28g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "almond-pancakes-berries",
+  "cat": "cat-breakfast",
+  "featured": false,
+  "title": "Cinnamon Almond Flour Pancakes with Warm Berry Compote",
+  "desc": "Fluffy almond-flour pancakes with cinnamon, topped with berries warmed just enough to go jammy. A slow weekend breakfast.",
+  "prep": "10 min",
+  "cook": "12 min",
+  "serves": "Serves 4 (2 pancakes each)",
+  "carbs": "8g carbs",
+  "ingredients": [
+   "2 cups almond flour",
+   "2 large eggs",
+   "1/2 cup unsweetened almond milk",
+   "1 tbsp monk fruit sweetener",
+   "1 tsp baking powder",
+   "1 tsp cinnamon",
+   "1 tsp vanilla extract",
+   "Pinch of salt",
+   "1 1/2 cups mixed berries",
+   "1 tbsp water",
+   "1 tsp lemon juice",
+   "2 tbsp butter (for the pan)"
+  ],
+  "steps": [
+   "Mix the Batter: Whisk almond flour, baking powder, cinnamon, sweetener and salt. Whisk in eggs, almond milk and vanilla until smooth; rest 5 minutes.",
+   "Warm the Berries: Simmer berries with water and lemon juice 3–4 minutes until they soften and release their juices.",
+   "Cook the Pancakes: Melt butter in a skillet over medium-low heat. Ladle 1/4-cup pancakes; cook 2–3 minutes per side until golden.",
+   "Serve: Stack two pancakes per plate and spoon warm berries over the top."
+  ],
+  "nutrition": {
+   "cal": "280",
+   "carbs": "8g",
+   "fiber": "4g",
+   "protein": "10g",
+   "fat": "18g"
+  },
+  "nutNote": "Nutrition per serving, 2 pancakes (estimate)"
+ },
+ {
+  "id": "cauliflower-pizza",
+  "cat": "cat-lowcarb",
+  "featured": false,
+  "title": "Cauliflower Crust Margherita Pizza",
+  "desc": "A crisp cauliflower crust, fresh mozzarella, tomato and basil. Pizza night, without the flour.",
+  "prep": "15 min",
+  "cook": "20 min",
+  "serves": "Serves 4",
+  "carbs": "8g carbs",
+  "ingredients": [
+   "1 large head cauliflower (riced, about 4 cups)",
+   "1 large egg",
+   "1 cup shredded mozzarella",
+   "1/4 cup grated parmesan",
+   "1 tsp Italian seasoning",
+   "Salt",
+   "1/2 cup no-sugar-added marinara",
+   "4 oz fresh mozzarella (sliced)",
+   "1/2 cup cherry tomatoes (halved)",
+   "1/4 cup fresh basil leaves",
+   "1 tbsp olive oil"
+  ],
+  "steps": [
+   "Dry the Cauliflower: Microwave riced cauliflower 5 minutes, cool, then squeeze dry in a clean towel — this is what makes the crust crisp.",
+   "Form the Crust: Mix cauliflower with egg, shredded mozzarella, parmesan, seasoning and salt. Press into a thin round on a parchment-lined pan.",
+   "Bake the Crust: Bake at 425°F for 12–14 minutes until golden at the edges.",
+   "Top & Finish: Spread marinara, add mozzarella and tomatoes, and bake 5 more minutes until bubbly. Top with basil and a drizzle of olive oil."
+  ],
+  "nutrition": {
+   "cal": "310",
+   "carbs": "8g",
+   "fiber": "4g",
+   "protein": "18g",
+   "fat": "20g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "spaghetti-squash-bolognese",
+  "cat": "cat-lowcarb",
+  "featured": false,
+  "title": "Spaghetti Squash with Turkey Bolognese",
+  "desc": "Roasted spaghetti squash strands under a slow-simmered turkey Bolognese. It eats like pasta night.",
+  "prep": "10 min",
+  "cook": "35 min",
+  "serves": "Serves 4",
+  "carbs": "10g carbs",
+  "ingredients": [
+   "1 lb ground turkey",
+   "1 medium spaghetti squash (halved, seeds out)",
+   "1 onion (diced)",
+   "2 carrots (diced)",
+   "3 cloves garlic (minced)",
+   "1 can (28 oz) crushed tomatoes (no sugar added)",
+   "2 tbsp tomato paste",
+   "1/4 cup grated parmesan",
+   "2 tbsp olive oil",
+   "1 tsp dried oregano",
+   "1 tsp dried basil",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Roast the Squash: Cut-side down on a sheet pan, roast at 400°F for 30–35 minutes until strands pull apart easily with a fork.",
+   "Brown the Turkey: Sauté onion and carrots in olive oil 5 minutes; add turkey and cook until browned.",
+   "Simmer the Sauce: Stir in garlic, tomato paste, crushed tomatoes, oregano and basil; simmer 15 minutes until thick.",
+   "Serve: Scrape squash into strands, top with Bolognese and parmesan."
+  ],
+  "nutrition": {
+   "cal": "360",
+   "carbs": "10g",
+   "fiber": "4g",
+   "protein": "34g",
+   "fat": "16g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "chicken-cacciatore",
+  "cat": "cat-slowcooker",
+  "featured": false,
+  "title": "Slow Cooker Chicken Cacciatore",
+  "desc": "Chicken thighs braised all afternoon with peppers, mushrooms and tomatoes. Serve it over cauliflower rice or on its own.",
+  "prep": "15 min",
+  "cook": "6 hrs on low",
+  "serves": "Serves 6",
+  "carbs": "9g carbs",
+  "ingredients": [
+   "6 bone-in chicken thighs (skin removed)",
+   "2 bell peppers (sliced)",
+   "8 oz mushrooms (sliced)",
+   "1 onion (sliced)",
+   "3 cloves garlic (minced)",
+   "1 can (28 oz) crushed tomatoes (no sugar added)",
+   "2 tbsp olive oil",
+   "1 tsp dried oregano",
+   "1 tsp dried basil",
+   "1/2 tsp red pepper flakes",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Brown the Chicken: Season thighs and sear in olive oil 4 minutes per side until golden (optional but worth it).",
+   "Load the Cooker: Layer peppers, mushrooms, onion and garlic in the slow cooker; place chicken on top and pour tomatoes over.",
+   "Cook: Season with oregano, basil, red pepper flakes, salt and pepper. Cook on low 6 hours (or high 3–4 hours).",
+   "Serve: Lift chicken out, spoon sauce and vegetables over the top."
+  ],
+  "nutrition": {
+   "cal": "340",
+   "carbs": "9g",
+   "fiber": "3g",
+   "protein": "36g",
+   "fat": "14g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "pork-carnitas-cups",
+  "cat": "cat-slowcooker",
+  "featured": false,
+  "title": "Slow Cooker Pork Carnitas Lettuce Cups",
+  "desc": "Pork shoulder slow-cooked with orange, lime and cumin until it shreds, then crisped at the edges. Spoon into lettuce cups with avocado.",
+  "prep": "15 min",
+  "cook": "8 hrs on low",
+  "serves": "Serves 6",
+  "carbs": "5g carbs",
+  "ingredients": [
+   "3 lb pork shoulder (cut into 3-inch chunks)",
+   "1 orange (juiced)",
+   "2 limes (1 juiced, 1 wedges)",
+   "1 onion (quartered)",
+   "4 cloves garlic (smashed)",
+   "1 jalapeño (halved)",
+   "1 head butter lettuce (leaves separated)",
+   "1 avocado (sliced)",
+   "1 tbsp cumin",
+   "1 tbsp chili powder",
+   "1 tsp dried oregano",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Season the Pork: Rub pork with cumin, chili powder, oregano, salt and pepper.",
+   "Load the Cooker: Place pork in the slow cooker with onion, garlic, jalapeño, orange juice and lime juice.",
+   "Cook & Shred: Cook on low 8 hours until it falls apart. Shred with two forks.",
+   "Crisp & Serve: Spread shredded pork on a sheet pan and broil 3–4 minutes until the edges crisp. Serve in lettuce cups with avocado and lime wedges."
+  ],
+  "nutrition": {
+   "cal": "390",
+   "carbs": "5g",
+   "fiber": "2g",
+   "protein": "34g",
+   "fat": "22g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "zucchini-fries",
+  "cat": "cat-airfryer",
+  "featured": false,
+  "title": "Air Fryer Garlic Parmesan Zucchini Fries",
+  "desc": "Zucchini sticks in a crisp parmesan-almond coating, straight from the air fryer. A snack that eats like a side dish.",
+  "prep": "10 min",
+  "cook": "12 min",
+  "serves": "Serves 4",
+  "carbs": "5g carbs",
+  "ingredients": [
+   "2 medium zucchini (cut into fry-sized sticks)",
+   "1/2 cup almond flour",
+   "1/2 cup grated parmesan",
+   "1 tsp garlic powder",
+   "1 tsp paprika",
+   "Salt and pepper",
+   "2 eggs (beaten)",
+   "Olive oil spray"
+  ],
+  "steps": [
+   "Heat the Air Fryer: Heat to 400°F.",
+   "Mix the Coating: Combine almond flour, parmesan, garlic powder, paprika, salt and pepper.",
+   "Coat the Fries: Dip zucchini in egg, then roll in the parmesan mixture.",
+   "Cook: Arrange in a single layer, spray lightly with oil, and cook 10–12 minutes, flipping once, until golden and crisp."
+  ],
+  "nutrition": {
+   "cal": "180",
+   "carbs": "5g",
+   "fiber": "2g",
+   "protein": "8g",
+   "fat": "12g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "shrimp-skewers",
+  "cat": "cat-airfryer",
+  "featured": false,
+  "title": "Air Fryer Lemon Herb Shrimp Skewers",
+  "desc": "Shrimp skewers with lemon, garlic and herbs, cooked in 8 minutes. Dinner off the skewer, straight onto the plate.",
+  "prep": "10 min",
+  "cook": "8 min",
+  "serves": "Serves 4",
+  "carbs": "4g carbs",
+  "ingredients": [
+   "1 1/2 lb large shrimp (peeled, deveined)",
+   "1 zucchini (half-moons)",
+   "1 lemon (half juiced, half wedges)",
+   "3 cloves garlic (minced)",
+   "2 tbsp chopped parsley",
+   "2 tbsp olive oil",
+   "1 tsp dried oregano",
+   "1/2 tsp red pepper flakes",
+   "Salt and pepper",
+   "8 wooden skewers (soaked 10 minutes)"
+  ],
+  "steps": [
+   "Marinate: Toss shrimp with olive oil, garlic, lemon juice, oregano, red pepper flakes, salt and pepper; rest 10 minutes.",
+   "Skewer: Thread shrimp and zucchini onto soaked skewers.",
+   "Cook: Heat air fryer to 400°F. Cook skewers 7–8 minutes, flipping once, until shrimp are pink and opaque.",
+   "Serve: Shower with parsley and serve with lemon wedges."
+  ],
+  "nutrition": {
+   "cal": "260",
+   "carbs": "4g",
+   "fiber": "1g",
+   "protein": "30g",
+   "fat": "12g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "buffalo-celery-boats",
+  "cat": "cat-snacks",
+  "featured": false,
+  "title": "Buffalo Chicken Celery Boats",
+  "desc": "Shredded buffalo chicken and cream cheese piled into crisp celery boats. The crunch is the point.",
+  "prep": "10 min",
+  "cook": "0 min",
+  "serves": "Serves 4 (2 boats each)",
+  "carbs": "2g carbs",
+  "ingredients": [
+   "2 cups shredded cooked chicken",
+   "1/4 cup hot sauce (such as Frank's RedHot)",
+   "4 oz cream cheese (softened)",
+   "1/4 cup crumbled blue cheese",
+   "8 celery stalks (cut into 4-inch pieces)",
+   "2 tbsp chopped chives"
+  ],
+  "steps": [
+   "Make the Filling: Stir chicken, hot sauce and cream cheese until evenly coated; fold in blue cheese.",
+   "Fill the Boats: Spoon the mixture into the celery pieces.",
+   "Finish: Top with chives and serve cold. Keeps in the fridge up to 3 days."
+  ],
+  "nutrition": {
+   "cal": "180",
+   "carbs": "2g",
+   "fiber": "1g",
+   "protein": "14g",
+   "fat": "12g"
+  },
+  "nutNote": "Nutrition per serving, 2 boats (estimate)"
+ },
+ {
+  "id": "salmon-cucumber-bites",
+  "cat": "cat-snacks",
+  "featured": false,
+  "title": "Cucumber Smoked Salmon Bites",
+  "desc": "Cool cucumber rounds topped with smoked salmon, herbed cream cheese and dill. No cooking, all appetizer.",
+  "prep": "15 min",
+  "cook": "0 min",
+  "serves": "Serves 4 (3 bites each)",
+  "carbs": "2g carbs",
+  "ingredients": [
+   "1 large English cucumber (sliced into 12 thick rounds)",
+   "4 oz smoked salmon (torn into pieces)",
+   "4 oz cream cheese (softened)",
+   "1 tbsp chopped fresh dill (plus more to garnish)",
+   "1 tsp lemon zest",
+   "1 tsp lemon juice",
+   "1/2 tsp garlic powder",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Whip the Cream Cheese: Beat cream cheese with dill, lemon zest, lemon juice, garlic powder, salt and pepper until fluffy.",
+   "Build the Bites: Spread a spoonful on each cucumber round.",
+   "Top & Serve: Lay smoked salmon over the top, garnish with dill, and serve cold."
+  ],
+  "nutrition": {
+   "cal": "130",
+   "carbs": "2g",
+   "fiber": "1g",
+   "protein": "10g",
+   "fat": "9g"
+  },
+  "nutNote": "Nutrition per serving, 3 bites (estimate)"
+ },
+ {
+  "id": "chocolate-avocado-mousse",
+  "cat": "cat-desserts",
+  "featured": false,
+  "title": "Chocolate Avocado Mousse",
+  "desc": "Avocado, cocoa and a little sweetener whipped into a silky mousse. Nobody guesses the first ingredient.",
+  "prep": "10 min",
+  "cook": "0 min · Chill 30 min",
+  "serves": "Serves 4",
+  "carbs": "4g carbs",
+  "ingredients": [
+   "2 ripe avocados",
+   "1/3 cup unsweetened cocoa powder",
+   "1/4 cup monk fruit sweetener",
+   "1/2 cup heavy cream",
+   "1 tsp vanilla extract",
+   "Pinch of salt",
+   "2 tbsp sugar-free chocolate chips",
+   "4 mint leaves (optional)"
+  ],
+  "steps": [
+   "Blend: Blend avocados, cocoa, sweetener, cream, vanilla and salt until completely smooth, scraping the sides once.",
+   "Chill: Divide into 4 small cups and chill at least 30 minutes to set.",
+   "Serve: Top with chocolate chips and mint, and serve cold."
+  ],
+  "nutrition": {
+   "cal": "210",
+   "carbs": "4g",
+   "fiber": "5g",
+   "protein": "3g",
+   "fat": "18g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "berry-chia-pudding",
+  "cat": "cat-desserts",
+  "featured": false,
+  "title": "Berry Chia Pudding with Coconut Cream",
+  "desc": "Chia seeds soaked overnight in almond milk with berries, crowned with coconut cream. Dessert that doubles as breakfast.",
+  "prep": "10 min",
+  "cook": "0 min · Chill 4 hrs",
+  "serves": "Serves 4",
+  "carbs": "8g carbs",
+  "ingredients": [
+   "1/2 cup chia seeds",
+   "2 cups unsweetened almond milk",
+   "1 tbsp monk fruit sweetener",
+   "1 tsp vanilla extract",
+   "1 cup mixed berries",
+   "1/2 cup canned coconut cream (chilled, thick part only)",
+   "1 tbsp shredded unsweetened coconut"
+  ],
+  "steps": [
+   "Mix: Whisk chia seeds, almond milk, sweetener and vanilla in a bowl or jar.",
+   "Set: Rest 10 minutes, stir again to break up clumps, then refrigerate at least 4 hours (or overnight).",
+   "Serve: Spoon into cups, top with berries, a dollop of coconut cream and shredded coconut."
+  ],
+  "nutrition": {
+   "cal": "190",
+   "carbs": "8g",
+   "fiber": "6g",
+   "protein": "5g",
+   "fat": "12g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "turkey-taco-bowls",
+  "cat": "cat-mealprep",
+  "featured": false,
+  "title": "Turkey Taco Bowls with Cauliflower Rice",
+  "desc": "Seasoned ground turkey, cauliflower rice and all the taco toppings, portioned into four grab-and-go bowls.",
+  "prep": "15 min",
+  "cook": "15 min",
+  "serves": "Serves 4",
+  "carbs": "8g carbs",
+  "ingredients": [
+   "1 1/2 lb ground turkey",
+   "4 cups cauliflower rice",
+   "1 cup cherry tomatoes (halved)",
+   "1 avocado (diced)",
+   "1/2 red onion (diced)",
+   "1 lime (wedges)",
+   "1/4 cup chopped cilantro",
+   "1/2 cup shredded cheddar",
+   "1/2 cup sour cream",
+   "2 tbsp olive oil",
+   "2 tbsp taco seasoning (no sugar added)",
+   "Salt"
+  ],
+  "steps": [
+   "Cook the Turkey: Brown turkey in olive oil with taco seasoning, breaking it up, 8–10 minutes.",
+   "Cook the Rice: Sauté cauliflower rice 4–5 minutes with salt.",
+   "Build the Bowls: Divide rice and turkey into 4 containers; top with tomatoes, onion, cheddar, avocado and cilantro.",
+   "Pack: Add a spoonful of sour cream and a lime wedge to each. Fridge up to 4 days."
+  ],
+  "nutrition": {
+   "cal": "350",
+   "carbs": "8g",
+   "fiber": "4g",
+   "protein": "34g",
+   "fat": "16g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ },
+ {
+  "id": "beef-broccoli-prep",
+  "cat": "cat-mealprep",
+  "featured": false,
+  "title": "Beef & Broccoli Stir-Fry Meal Prep Bowls",
+  "desc": "Ground beef and broccoli in a savory sesame sauce, over cauliflower rice. Four lunches, one pan.",
+  "prep": "15 min",
+  "cook": "15 min",
+  "serves": "Serves 4",
+  "carbs": "8g carbs",
+  "ingredients": [
+   "1 1/2 lb ground beef",
+   "4 cups broccoli florets",
+   "4 cups cauliflower rice",
+   "3 scallions (sliced)",
+   "3 cloves garlic (minced)",
+   "1 tbsp grated ginger",
+   "3 tbsp coconut aminos (or low-sodium tamari)",
+   "1 tbsp sesame oil",
+   "1 tsp rice vinegar",
+   "1/2 tsp red pepper flakes",
+   "2 tbsp olive oil",
+   "1 tbsp sesame seeds",
+   "Salt and pepper"
+  ],
+  "steps": [
+   "Brown the Beef: Cook beef in olive oil over high heat, breaking it up, until browned; drain excess fat.",
+   "Build the Sauce: Stir in garlic, ginger, coconut aminos, sesame oil, rice vinegar and red pepper flakes; cook 2 minutes.",
+   "Add the Broccoli: Add broccoli and 1/4 cup water; cover and steam 4–5 minutes until bright green and tender-crisp.",
+   "Pack the Bowls: Sauté cauliflower rice 4 minutes with salt. Divide rice and stir-fry into 4 containers; top with scallions and sesame seeds. Fridge up to 4 days."
+  ],
+  "nutrition": {
+   "cal": "380",
+   "carbs": "8g",
+   "fiber": "3g",
+   "protein": "36g",
+   "fat": "18g"
+  },
+  "nutNote": "Nutrition per serving (estimate)"
+ }
+]
