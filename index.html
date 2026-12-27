@@ -3144,6 +3144,9 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 section,.cat-block{scroll-margin-top:92px}
+.cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:80;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:16px 20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.cookie-banner p{margin:0;flex:1;min-width:220px}
+@media(max-width:720px){.plan-table-wrap{overflow-x:auto}table.plan{min-width:560px}nav.main a{padding:8px 10px;font-size:.92rem}.brand .tag{display:none}section{padding:40px 0}.hero-card{padding:26px 20px}.hero-card h1{font-size:2rem}}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:"Source Sans 3",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:17px;line-height:1.6}
 h1,h2,h3,h4{font-family:"Lora",Georgia,serif;line-height:1.2;margin:0}
 a{color:var(--green-2)}
@@ -3588,7 +3591,7 @@ body.locked{overflow:hidden}
   <div class="wrap inner">
     <img class="logo" src="assets/logo.webp" width="1600" height="1600" alt="" />
     <span class="fname">Diabetes Friendly Eats</span>
-    <p><a href="https://www.pinterest.com/kingsoverqueens2012/" target="_blank" rel="noopener">Follow us on Pinterest</a> · <a href="https://www.instagram.com/diabetes.friendly.eats/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61596514785135" target="_blank" rel="noopener">Facebook</a> · <a href="#recipes">Recipes</a> · <a href="#mealplan">Meal Plan</a> · <a href="#shop">Shop</a> · <a href="https://app.diabetesfriendlyeats.com/">Meal Plan App</a> · <a href="/privacy.html">Privacy Policy</a></p>
+    <p><a href="https://www.pinterest.com/kingsoverqueens2012/" target="_blank" rel="noopener">Follow us on Pinterest</a> · <a href="https://www.instagram.com/diabetes.friendly.eats/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61596514785135" target="_blank" rel="noopener">Facebook</a> · <a href="#recipes">Recipes</a> · <a href="#mealplan">Meal Plan</a> · <a href="#shop">Shop</a> · <a href="https://app.diabetesfriendlyeats.com/">Meal Plan App</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy Policy</a></p>
     <p><a href="mailto:hello@diabetesfriendlyeats.com?subject=Weekly%20meal%20plan%20please">Get the weekly meal plan by email →</a></p>
     <p>Questions? Write to <a href="mailto:hello@diabetesfriendlyeats.com">hello@diabetesfriendlyeats.com</a></p>
     <p>General information only — not medical advice. Talk to your clinician or a registered dietitian about your own eating plan.</p>
@@ -3865,5 +3868,7 @@ function openRecipeFromHash(){
 window.addEventListener('hashchange', openRecipeFromHash);
 openRecipeFromHash();
 </script>
+<div class="cookie-banner" id="cookieBanner" hidden><p>We use cookies for analytics and ads. See our <a href="/privacy.html">Privacy Policy</a>.</p><button class="btn btn-solid" id="cookieOk" type="button">OK</button></div>
+<script>(function(){try{if(!localStorage.getItem('dfe-cookie-ok')){var b=document.getElementById('cookieBanner');b.hidden=false;document.getElementById('cookieOk').addEventListener('click',function(){localStorage.setItem('dfe-cookie-ok','1');b.hidden=true;});}}catch(e){}})();</script>
 </body>
 </html>
