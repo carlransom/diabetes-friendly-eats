@@ -3143,11 +3143,13 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+section,.cat-block{scroll-margin-top:92px}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:"Source Sans 3",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:17px;line-height:1.6}
 h1,h2,h3,h4{font-family:"Lora",Georgia,serif;line-height:1.2;margin:0}
 a{color:var(--green-2)}
 img{max-width:100%;display:block}
 button,[role="button"],a.btn{min-height:44px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 section{padding:56px 0}
 .section-head{max-width:680px;margin-bottom:28px}
@@ -3196,6 +3198,12 @@ nav.main a:hover{background:var(--green-soft);color:var(--green)}
 .plate b{display:block;font-family:"Lora",Georgia,serif;font-size:1.05rem;color:#FFF3D6}
 .plate span{font-size:.92rem;color:#E9E4CC}
 
+.byline{color:var(--ink-soft);font-size:.92rem;margin:4px 0 10px}
+.recipe-search{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 26px}
+.recipe-search input{flex:1;min-width:220px;padding:13px 18px;border:2px solid var(--line);border-radius:999px;font-size:1rem;background:var(--paper);color:var(--ink)}
+.recipe-search input:focus{outline:3px solid var(--gold);outline-offset:2px}
+.recipe-search .count{color:var(--ink-soft);font-weight:600}
+.no-results{padding:28px;border:1px dashed var(--line);border-radius:16px;text-align:center;color:var(--ink-soft)}
 /* Categories */
 .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .cat-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);display:block;transition:transform .15s ease}
@@ -3273,6 +3281,26 @@ table.plan tr:last-child td{border-bottom:none}
 .grocery h4{color:var(--green);font-size:1.05rem;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--gold-soft)}
 .grocery ul{margin:0;padding-left:18px;color:var(--ink-soft);font-size:.95rem}
 .grocery li{margin-bottom:4px}
+
+/* Search / filter */
+(function(){
+  var input=document.getElementById('recipeSearch'), count=document.getElementById('searchCount'), none=document.getElementById('noResults');
+  if(!input) return;
+  function apply(){
+    var q=input.value.trim().toLowerCase(), shown=0;
+    document.querySelectorAll('#recipeSections .cat-block').forEach(function(block){
+      var visible=0;
+      block.querySelectorAll('.card-shell').forEach(function(card){
+        var hit=!q || (card.getAttribute('data-search')||'').indexOf(q)>-1;
+        card.style.display=hit?'':'none'; if(hit) visible++;
+      });
+      block.style.display=visible?'':'none'; shown+=visible;
+    });
+    count.textContent=q?shown+(shown===1?' recipe found':' recipes found'):'';
+    none.hidden=shown>0;
+  }
+  input.addEventListener('input',apply);
+})();
 
 /* Shop */
 .disclosure{background:var(--gold-soft);border-radius:12px;padding:12px 18px;font-weight:600;color:#6B5312;margin-bottom:22px}
@@ -3459,6 +3487,8 @@ body.locked{overflow:hidden}
         <h2 id="recipes-h">64 recipes, carb counts up front</h2>
         <p>Every card shows prep time, cook time, servings and carbs per serving before you click. Open a recipe for the full ingredients, numbered steps and nutrition panel. All nutrition numbers are estimates.</p>
       </div>
+      <div class="recipe-search"><label class="sr-only" for="recipeSearch">Search recipes</label><input id="recipeSearch" type="search" placeholder="Search recipes — try salmon, keto, 5g carbs…" autocomplete="off" /><span class="count" id="searchCount" role="status" aria-live="polite"></span></div>
+      <p class="no-results" id="noResults" hidden>No recipes match that search. Try a shorter word, like “chicken” or “soup”.</p>
       <div id="recipeSections"></div>
     </div>
   </section>
@@ -3559,6 +3589,7 @@ body.locked{overflow:hidden}
     <img class="logo" src="assets/logo.webp" width="1600" height="1600" alt="" />
     <span class="fname">Diabetes Friendly Eats</span>
     <p><a href="https://www.pinterest.com/kingsoverqueens2012/" target="_blank" rel="noopener">Follow us on Pinterest</a> · <a href="https://www.instagram.com/diabetes.friendly.eats/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61596514785135" target="_blank" rel="noopener">Facebook</a> · <a href="#recipes">Recipes</a> · <a href="#mealplan">Meal Plan</a> · <a href="#shop">Shop</a> · <a href="https://app.diabetesfriendlyeats.com/">Meal Plan App</a> · <a href="/privacy.html">Privacy Policy</a></p>
+    <p><a href="mailto:hello@diabetesfriendlyeats.com?subject=Weekly%20meal%20plan%20please">Get the weekly meal plan by email →</a></p>
     <p>Questions? Write to <a href="mailto:hello@diabetesfriendlyeats.com">hello@diabetesfriendlyeats.com</a></p>
     <p>General information only — not medical advice. Talk to your clinician or a registered dietitian about your own eating plan.</p>
     <p>As an Amazon Associate I earn from qualifying purchases.</p>
@@ -3697,7 +3728,7 @@ function shareHTML(r, inModal){
 }
 function cardHTML(r, typo, eager){
   var img = r.img ? '<img src="'+r.img+'" width="1920" height="1280" alt="'+esc(r.imgAlt||r.title)+'"'+(eager?'':' loading="lazy"')+' />' : '';
-  return '<div class="card-shell">'
+  return '<div class="card-shell" data-search="'+esc((r.title+' '+r.desc+' '+r.cat+' '+r.carbs).toLowerCase())+'">'
     + '<button type="button" class="rcard'+(typo?' typo':'')+'" data-recipe="'+r.id+'" aria-haspopup="dialog">'
     + img
     + '<span class="body">' + (typo?'<span class="rule"></span>':'')
@@ -3709,6 +3740,12 @@ function cardHTML(r, typo, eager){
     + '</div>';
 }
 
+.byline{color:var(--ink-soft);font-size:.92rem;margin:4px 0 10px}
+.recipe-search{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 26px}
+.recipe-search input{flex:1;min-width:220px;padding:13px 18px;border:2px solid var(--line);border-radius:999px;font-size:1rem;background:var(--paper);color:var(--ink)}
+.recipe-search input:focus{outline:3px solid var(--gold);outline-offset:2px}
+.recipe-search .count{color:var(--ink-soft);font-weight:600}
+.no-results{padding:28px;border:1px dashed var(--line);border-radius:16px;text-align:center;color:var(--ink-soft)}
 /* Categories */
 document.getElementById('catGrid').innerHTML = CATEGORIES.map(function(c){
   var n = RECIPES.filter(function(r){return r.cat===c.id;}).length;
