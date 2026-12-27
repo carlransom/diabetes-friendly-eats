@@ -127,7 +127,8 @@ def page_html(r, ld, related):
     ld_page = dict(ld)
     ld_page["@id"] = url
     ld_page["url"] = url
-    ld_page["author"] = {"@type": "Person", "name": "Carl"}
+    ld_page["author"] = {"@type": "Organization", "name": "Diabetes Friendly Eats"}
+    if r.get("img"): ld_page["image"] = f"{SITE}/{r['img']}"
     ld_page["dateModified"] = "2026-12-27"
     ld_json = json.dumps({"@context": "https://schema.org", "@graph": [ld_page]},
                          indent=2, ensure_ascii=False)
@@ -159,7 +160,7 @@ def page_html(r, ld, related):
 <p class="crumb"><a href="/">All recipes</a> › <a href="/#{r["cat"]}">{e(CATS[r["cat"]])}</a></p>
 <h1>{e(r["title"])}</h1>
 <p class="lede">{e(r["desc"])}</p>
-<p class="est">By Carl · Diabetes Friendly Eats · Updated December 27, 2026</p>
+<p class="est">Diabetes Friendly Eats · Updated December 27, 2026</p>
 <div class="meta"><span>Prep {e(r["prep"])}</span><span>Cook {e(r["cook"])}</span><span>{e(r["serves"])}</span><span class="carbs">{e(r["carbs"])} / serving</span></div>
 {img_tag}
 <h2>Ingredients</h2>
@@ -197,7 +198,7 @@ for r in RECIPES:
 print(f"wrote {len(written)} recipe pages")
 
 # --- sitemap + robots -------------------------------------------------------
-urls = [f"{SITE}/"] + [f"{SITE}/recipes/{i}.html" for i in written]
+urls = [f"{SITE}/", f"{SITE}/about.html", f"{SITE}/contact.html", f"{SITE}/privacy.html"] + [f"{SITE}/recipes/{i}.html" for i in written]
 sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
 for u in urls:
