@@ -3285,25 +3285,6 @@ table.plan tr:last-child td{border-bottom:none}
 .grocery ul{margin:0;padding-left:18px;color:var(--ink-soft);font-size:.95rem}
 .grocery li{margin-bottom:4px}
 
-/* Search / filter */
-(function(){
-  var input=document.getElementById('recipeSearch'), count=document.getElementById('searchCount'), none=document.getElementById('noResults');
-  if(!input) return;
-  function apply(){
-    var q=input.value.trim().toLowerCase(), shown=0;
-    document.querySelectorAll('#recipeSections .cat-block').forEach(function(block){
-      var visible=0;
-      block.querySelectorAll('.card-shell').forEach(function(card){
-        var hit=!q || (card.getAttribute('data-search')||'').indexOf(q)>-1;
-        card.style.display=hit?'':'none'; if(hit) visible++;
-      });
-      block.style.display=visible?'':'none'; shown+=visible;
-    });
-    count.textContent=q?shown+(shown===1?' recipe found':' recipes found'):'';
-    none.hidden=shown>0;
-  }
-  input.addEventListener('input',apply);
-})();
 
 /* Shop */
 .disclosure{background:var(--gold-soft);border-radius:12px;padding:12px 18px;font-weight:600;color:#6B5312;margin-bottom:22px}
@@ -3385,6 +3366,7 @@ body.locked{overflow:hidden}
   html{scroll-behavior:auto}
   .cat-card{transition:none}
 }
+.cookie-banner[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -3400,7 +3382,8 @@ body.locked{overflow:hidden}
       <a href="#recipes">Recipes</a>
       <a href="#mealplan">Meal Plan</a>
       <a href="#shop">Shop</a>
-      <a href="#about">About</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
     </nav>
   </div>
 </header>
@@ -3577,7 +3560,6 @@ body.locked{overflow:hidden}
           <p>I'm Carl. I live with type 2 diabetes, and I cook this way every day — not because a textbook told me to, but because this is my kitchen, my plate, my life. These are the meals my whole family actually eats. I'm not a doctor or a dietitian; I'm a home cook sharing what works at my table.</p>
           <p>New recipes land on Pinterest first — boards for dinners, breakfasts, snacks, desserts and meal prep, all in one place.</p>
           <p>Questions or a recipe request? The best way to reach the site is by email at <a href="mailto:hello@diabetesfriendlyeats.com">hello@diabetesfriendlyeats.com</a>.</p>
-          <a class="pin-link" href="https://www.pinterest.com/kingsoverqueens2012/" target="_blank" rel="noopener">Follow Diabetes Friendly Eats on Pinterest →</a>
           <a class="pin-link" href="https://www.instagram.com/diabetes.friendly.eats/" target="_blank" rel="noopener">Follow Diabetes Friendly Eats on Instagram →</a>
           <a class="pin-link" href="https://www.facebook.com/profile.php?id=61596514785135" target="_blank" rel="noopener">Follow Diabetes Friendly Eats on Facebook →</a>
         </div>
@@ -3591,8 +3573,8 @@ body.locked{overflow:hidden}
   <div class="wrap inner">
     <img class="logo" src="assets/logo.webp" width="1600" height="1600" alt="" />
     <span class="fname">Diabetes Friendly Eats</span>
-    <p><a href="https://www.pinterest.com/kingsoverqueens2012/" target="_blank" rel="noopener">Follow us on Pinterest</a> · <a href="https://www.instagram.com/diabetes.friendly.eats/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61596514785135" target="_blank" rel="noopener">Facebook</a> · <a href="#recipes">Recipes</a> · <a href="#mealplan">Meal Plan</a> · <a href="#shop">Shop</a> · <a href="https://app.diabetesfriendlyeats.com/">Meal Plan App</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy Policy</a></p>
-    <p><a href="mailto:hello@diabetesfriendlyeats.com?subject=Weekly%20meal%20plan%20please">Get the weekly meal plan by email →</a></p>
+    <p><a href="https://www.instagram.com/diabetes.friendly.eats/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61596514785135" target="_blank" rel="noopener">Facebook</a> · <a href="#recipes">Recipes</a> · <a href="#mealplan">Meal Plan</a> · <a href="#shop">Shop</a> · <a href="https://app.diabetesfriendlyeats.com/">Meal Plan App</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy Policy</a></p>
+    <form id="emailSignup" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:14px 0"><label class="sr-only" for="signupEmail">Email address</label><input id="signupEmail" type="email" required placeholder="Your email for the weekly meal plan" style="padding:12px 16px;border-radius:999px;border:2px solid var(--line);min-width:260px" /><button class="btn btn-solid" type="submit">Get the weekly meal plan</button></form><script>document.getElementById('emailSignup').addEventListener('submit',function(e){e.preventDefault();var em=document.getElementById('signupEmail').value.trim();window.location.href='mailto:hello@diabetesfriendlyeats.com?subject='+encodeURIComponent('Weekly meal plan please')+'&body='+encodeURIComponent('Please add '+em+' to the weekly meal plan email.');});</script>
     <p>Questions? Write to <a href="mailto:hello@diabetesfriendlyeats.com">hello@diabetesfriendlyeats.com</a></p>
     <p>General information only — not medical advice. Talk to your clinician or a registered dietitian about your own eating plan.</p>
     <p>As an Amazon Associate I earn from qualifying purchases.</p>
@@ -3743,12 +3725,6 @@ function cardHTML(r, typo, eager){
     + '</div>';
 }
 
-.byline{color:var(--ink-soft);font-size:.92rem;margin:4px 0 10px}
-.recipe-search{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 26px}
-.recipe-search input{flex:1;min-width:220px;padding:13px 18px;border:2px solid var(--line);border-radius:999px;font-size:1rem;background:var(--paper);color:var(--ink)}
-.recipe-search input:focus{outline:3px solid var(--gold);outline-offset:2px}
-.recipe-search .count{color:var(--ink-soft);font-weight:600}
-.no-results{padding:28px;border:1px dashed var(--line);border-radius:16px;text-align:center;color:var(--ink-soft)}
 /* Categories */
 document.getElementById('catGrid').innerHTML = CATEGORIES.map(function(c){
   var n = RECIPES.filter(function(r){return r.cat===c.id;}).length;
@@ -3867,8 +3843,27 @@ function openRecipeFromHash(){
 }
 window.addEventListener('hashchange', openRecipeFromHash);
 openRecipeFromHash();
+/* Search / filter */
+(function(){
+  var input=document.getElementById('recipeSearch'), count=document.getElementById('searchCount'), none=document.getElementById('noResults');
+  if(!input) return;
+  function apply(){
+    var q=input.value.trim().toLowerCase(), shown=0;
+    document.querySelectorAll('#recipeSections .cat-block').forEach(function(block){
+      var visible=0;
+      block.querySelectorAll('.card-shell').forEach(function(card){
+        var hit=!q || (card.getAttribute('data-search')||'').indexOf(q)>-1;
+        card.style.display=hit?'':'none'; if(hit) visible++;
+      });
+      block.style.display=visible?'':'none'; shown+=visible;
+    });
+    count.textContent=q?shown+(shown===1?' recipe found':' recipes found'):'';
+    none.hidden=shown>0;
+  }
+  input.addEventListener('input',apply);
+})();
 </script>
 <div class="cookie-banner" id="cookieBanner" hidden><p>We use cookies for analytics and ads. See our <a href="/privacy.html">Privacy Policy</a>.</p><button class="btn btn-solid" id="cookieOk" type="button">OK</button></div>
-<script>(function(){try{if(!localStorage.getItem('dfe-cookie-ok')){var b=document.getElementById('cookieBanner');b.hidden=false;document.getElementById('cookieOk').addEventListener('click',function(){localStorage.setItem('dfe-cookie-ok','1');b.hidden=true;});}}catch(e){}})();</script>
+<script>(function(){var b=document.getElementById('cookieBanner'),ok=document.getElementById('cookieOk');function hide(){b.hidden=true;b.style.display='none';}try{if(localStorage.getItem('dfe-cookie-ok')){hide();return;}}catch(e){}b.hidden=false;ok.addEventListener('click',function(){hide();try{localStorage.setItem('dfe-cookie-ok','1');}catch(e){}});})();</script>
 </body>
 </html>

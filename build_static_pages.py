@@ -155,7 +155,7 @@ def page_html(r, ld, related):
 <style>{CSS}</style>
 </head>
 <body>
-<header class="site"><a class="brand" href="/"><img src="/assets/logo.webp" width="46" height="46" alt="Diabetes Friendly Eats logo" /><span><span class="name">Diabetes Friendly Eats</span><br /><span class="tag">Blood-sugar-friendly recipes you'll actually love</span></span></a></header>
+<header class="site"><a class="brand" href="/"><img src="/assets/logo.webp" width="46" height="46" alt="Diabetes Friendly Eats logo" /><span><span class="name">Diabetes Friendly Eats</span><br /><span class="tag">Blood-sugar-friendly recipes you'll actually love</span></span></a><nav class="main" aria-label="Main" style="margin-left:auto;display:flex;gap:14px;flex-wrap:wrap"><a href="/">Home</a><a href="/#recipes">Recipes</a><a href="/#mealplan">Meal Plan</a><a href="/#shop">Shop</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav></header>
 <main>
 <p class="crumb"><a href="/">All recipes</a> › <a href="/#{r["cat"]}">{e(CATS[r["cat"]])}</a></p>
 <h1>{e(r["title"])}</h1>
@@ -174,7 +174,7 @@ def page_html(r, ld, related):
 <div class="share"><span>Share this recipe:</span><a href="{share_pin}" target="_blank" rel="noopener">Pinterest</a><a class="fb" href="{share_fb}" target="_blank" rel="noopener">Facebook</a></div>
 <div class="related"><h2>More {e(CATS[r["cat"]])}</h2><ul>{rel}</ul><p><a href="/">← Browse all recipes</a></p></div>
 </main>
-<footer class="site"><p>{e(DISCLAIMER)}</p><p><a href="/">Diabetes Friendly Eats</a> · <a href="https://app.diabetesfriendlyeats.com/">Meal Plan App</a> · <a href="mailto:hello@diabetesfriendlyeats.com">hello@diabetesfriendlyeats.com</a></p></footer>
+<footer class="site"><p>{e(DISCLAIMER)}</p><p><a href="/">Diabetes Friendly Eats</a> · <a href="https://app.diabetesfriendlyeats.com/">Meal Plan App</a> · <a href="mailto:hello@diabetesfriendlyeats.com">hello@diabetesfriendlyeats.com</a> · <a href="/#recipes">Recipes</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy Policy</a></p></footer>
 </body>
 </html>
 """
